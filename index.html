@@ -212,6 +212,10 @@ div.film { cursor: auto; }
 .viewer__close { position: absolute; top: var(--space-md); right: var(--space-md); min-height: 44px; padding: 0 var(--space-md); border: 1px solid var(--color-paper); background: transparent; color: var(--color-paper); font-family: var(--font-display); font-weight: 500; font-variation-settings: "opsz" 12; font-size: var(--text-md); cursor: pointer; }
 .viewer__close:hover { background: var(--color-paper); color: var(--color-ink); }
 .viewer__close:focus-visible { outline: 2px solid var(--color-paper); outline-offset: 2px; }
+@media (max-width: 40rem) {
+  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); aspect-ratio: auto; }
+  .pair > .film, .pair > [data-slot] { width: 100%; height: auto; aspect-ratio: 9 / 16; }
+}
 </style>
 </head>
 <body>

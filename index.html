@@ -85,6 +85,8 @@ small, figcaption, nav, .btn, .label, .caption, .row__role, .footer { font-famil
 .nav__links a { color: var(--color-ink); text-decoration: none; }
 .nav__links a.btn--primary { color: var(--color-paper); }
 .nav__links a:not(.btn):hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
+@media (max-width: 60rem) { .nav__links li.nav__keep { display: list-item !important; } }
+@media (max-width: 40rem) { .nav__links { gap: var(--space-sm); font-size: var(--text-sm); } .nav__links .btn { min-height: 40px; padding: 0 var(--space-sm); font-size: var(--text-sm); } }
 
 /* controls */
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-hair) solid var(--color-ink); border-radius: 0; font-size: var(--text-md); line-height: 1; white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
@@ -226,6 +228,7 @@ div.film { cursor: auto; }
     <a class="wordmark" href="#top">Joshua Calleja</a>
     <nav aria-label="Main">
       <ul class="nav__links">
+        <li class="nav__keep"><a href="photography.html">Photography</a></li>
         <li><a class="btn btn--primary" href="#contact">Get in touch</a></li>
       </ul>
     </nav>

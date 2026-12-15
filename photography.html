@@ -230,6 +230,13 @@ div.film { cursor: auto; }
   .collage__row { display: contents; }
   .collage__row li { flex: var(--r) 1 calc(var(--r) * 140px); }
 }
+@media (max-width: 40rem) {
+  .collage__group + .collage__group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 116px; grid-auto-flow: dense; gap: var(--space-xs); }
+  .collage__group + .collage__group li { flex: none; }
+  .collage__group + .collage__group li.o-p { grid-row: span 2; }
+  .collage__group + .collage__group li.o-pano { grid-column: span 2; }
+  .collage__group + .collage__group img { width: 100%; height: 100%; object-fit: cover; }
+}
 .nav__links a.nav__text { font-family: var(--font-display); }
 @media (max-width: 60rem) { .nav__links li:not(:last-child) { display: list-item; } }
 @media (max-width: 40rem) { .nav__links { gap: var(--space-sm); font-size: var(--text-sm); } .nav__links .btn { min-height: 40px; padding: 0 var(--space-sm); font-size: var(--text-sm); } }
@@ -257,187 +264,187 @@ div.film { cursor: auto; }
   <section class="container collage" aria-label="Photographs">
       <div class="collage__group">
         <ul class="collage__row">
-          <li style="--r:0.666"><img src="gallery/fl-dsc2176.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2227.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/fl-dsc2253.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2329.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2353.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2176.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2227.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/fl-dsc2253.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2329.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2353.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
         <ul class="collage__row">
-          <li style="--r:0.666"><img src="gallery/fl-dsc2361.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2365.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/fl-dsc2375.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/fl-dsc2392.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2361.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2365.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/fl-dsc2375.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/fl-dsc2392.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
         <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/fl-dsc2431.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2439.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2450.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2513.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2515.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/fl-dsc2431.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2439.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2450.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2513.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2515.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
         <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/fl-dsc2533.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/fl-dsc2539.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2550.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2586.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/fl-dsc2533.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/fl-dsc2539.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2550.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2586.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
         <ul class="collage__row">
-          <li style="--r:0.666"><img src="gallery/fl-dsc2627.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2646.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/fl-dsc2652.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/fl-dsc2691.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2627.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2646.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/fl-dsc2652.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/fl-dsc2691.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
         <ul class="collage__row">
-          <li style="--r:0.666"><img src="gallery/fl-dsc2740.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/fl-dsc2753.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/fl-dsc2755.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-        </ul>
-      </div>
-      <div class="collage__group">
-        <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dsc1947.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dsc1957.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dsc1991.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-        </ul>
-        <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dsc2013.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dsc2014.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2740.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/fl-dsc2753.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/fl-dsc2755.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
       </div>
       <div class="collage__group">
         <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dsc1842.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dsc1845.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dsc1852.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dsc1947.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dsc1957.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dsc1991.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
         <ul class="collage__row">
-          <li style="--r:2.349"><img src="gallery/p-dsc1867.jpg" width="1400" height="596" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:2.349"><img src="gallery/p-dsc1871.jpg" width="1400" height="596" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:2.349"><img src="gallery/p-dsc1872.jpg" width="1400" height="596" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-        </ul>
-      </div>
-      <div class="collage__group">
-        <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf3299.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf3334.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dsc2013.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dsc2014.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
       </div>
       <div class="collage__group">
         <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf3195.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf3197.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf3200.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dsc1842.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dsc1845.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dsc1852.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
         <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf3202.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf3206.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf3207.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-        </ul>
-        <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf3208.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf3210.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf3211.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-pano" style="--r:2.349"><img src="gallery/p-dsc1867.jpg" width="1400" height="596" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-pano" style="--r:2.349"><img src="gallery/p-dsc1871.jpg" width="1400" height="596" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-pano" style="--r:2.349"><img src="gallery/p-dsc1872.jpg" width="1400" height="596" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
       </div>
       <div class="collage__group">
         <ul class="collage__row">
-          <li style="--r:0.666"><img src="gallery/p-dscf3067.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf3092.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf3105.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf3139.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf3150.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf3299.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf3334.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
       </div>
       <div class="collage__group">
         <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf2710.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf2711.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf2712.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf2714.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf3195.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf3197.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf3200.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
         <ul class="collage__row">
-          <li style="--r:0.666"><img src="gallery/p-dscf2828.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf2848.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf2854.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf2890.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf2907.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf3202.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf3206.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf3207.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
-      </div>
-      <div class="collage__group">
         <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf2619.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf2647.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.8"><img src="gallery/p-dscf2669.jpg" width="1120" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf2705.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf3208.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf3210.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf3211.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
       </div>
       <div class="collage__group">
         <ul class="collage__row">
-          <li style="--r:0.666"><img src="gallery/p-dscf1012.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf1013.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf1026.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf1033.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf1041.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-        </ul>
-        <ul class="collage__row">
-          <li style="--r:0.666"><img src="gallery/p-dscf1048.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf1051.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf1080.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf1088.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf1093.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf1096.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf1099.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf3067.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf3092.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf3105.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf3139.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf3150.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
       </div>
       <div class="collage__group">
         <ul class="collage__row">
-          <li style="--r:0.666"><img src="gallery/p-dscf0684.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf0697.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0699.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf0727.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0735.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf2710.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf2711.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf2712.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf2714.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
         <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf0739.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0749.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0763.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-        </ul>
-        <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf0766.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0781.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0788.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-        </ul>
-        <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf0797.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0809.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0812.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-        </ul>
-        <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf0849.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0858.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0861.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-        </ul>
-        <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf0865.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0869.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf2828.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf2848.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf2854.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf2890.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf2907.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
       </div>
       <div class="collage__group">
         <ul class="collage__row">
-          <li style="--r:0.666"><img src="gallery/p-dscf0502.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf0513.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf0651.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf0652.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:0.666"><img src="gallery/p-dscf0669.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf2619.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf2647.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.8"><img src="gallery/p-dscf2669.jpg" width="1120" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf2705.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
       </div>
       <div class="collage__group">
         <ul class="collage__row">
-          <li style="--r:1.501"><img src="gallery/p-dscf0033.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0239.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0252.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
-          <li style="--r:1.501"><img src="gallery/p-dscf0283.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf1012.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf1013.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf1026.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf1033.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf1041.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+        </ul>
+        <ul class="collage__row">
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf1048.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf1051.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf1080.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf1088.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf1093.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf1096.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf1099.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+      <div class="collage__group">
+        <ul class="collage__row">
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf0684.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf0697.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0699.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf0727.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0735.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+        </ul>
+        <ul class="collage__row">
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0739.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0749.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0763.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+        </ul>
+        <ul class="collage__row">
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0766.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0781.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0788.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+        </ul>
+        <ul class="collage__row">
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0797.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0809.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0812.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+        </ul>
+        <ul class="collage__row">
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0849.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0858.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0861.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+        </ul>
+        <ul class="collage__row">
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0865.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0869.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+      <div class="collage__group">
+        <ul class="collage__row">
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf0502.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf0513.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf0651.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf0652.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-p" style="--r:0.666"><img src="gallery/p-dscf0669.jpg" width="933" height="1400" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+      <div class="collage__group">
+        <ul class="collage__row">
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0033.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0239.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0252.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
+          <li class="o-l" style="--r:1.501"><img src="gallery/p-dscf0283.jpg" width="1400" height="933" alt="Photograph by Joshua Calleja" loading="lazy" decoding="async"></li>
         </ul>
       </div>
   </section>
